@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Recipe Card - Chocolate Cake</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="recipe-card">
+            <!-- Header Section -->
+            <header class="recipe-header">
+                <h1 class="recipe-title">Chocolate Cake</h1>
+                <div class="recipe-meta">
+                    <div class="meta-item">
+                        <span class="meta-icon">⏱️</span>
+                        <span class="meta-text">Prep: 30 min</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">🔥</span>
+                        <span class="meta-text">Cook: 45 min</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-icon">👥</span>
+                        <span class="meta-text">Serves: 8</span>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Recipe Image -->
+            <div class="recipe-image-container">
+                <img src="https://images.pexels.com/photos/291528/pexels-photo-291528.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Decadent Chocolate Cake" class="recipe-image">
+                <div class="image-overlay">
+                    <button class="start-cooking-btn" id="startCookingBtn">
+                        <span class="btn-text">Start Cooking</span>
+                        <span class="btn-icon">👨‍🍳</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-container" id="progressContainer">
+                <div class="progress-bar">
+                    <div class="progress-fill" id="progressFill"></div>
+                </div>
+                <div class="progress-text">
+                    <span id="currentStep">Ready to start</span>
+                    <span id="progressTimer">75:00</span>
+                </div>
+            </div>
+
+            <!-- Ingredients Section -->
+            <section class="ingredients-section">
+                <div class="section-header" id="ingredientsHeader">
+                    <h2 class="section-title">Ingredients</h2>
+                    <button class="toggle-btn" id="ingredientsToggle">
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                </div>
+                <div class="section-content" id="ingredientsContent">
+                    <ul class="ingredients-list">
+                        <li class="ingredient-item">2 cups all-purpose flour</li>
+                        <li class="ingredient-item">2 cups granulated sugar</li>
+                        <li class="ingredient-item">3/4 cup unsweetened cocoa powder</li>
+                        <li class="ingredient-item">2 teaspoons baking soda</li>
+                        <li class="ingredient-item">1 teaspoon baking powder</li>
+                        <li class="ingredient-item">1 teaspoon salt</li>
+                        <li class="ingredient-item">2 large eggs</li>
+                        <li class="ingredient-item">1 cup buttermilk</li>
+                        <li class="ingredient-item">1 cup strong black coffee, cooled</li>
+                        <li class="ingredient-item">1/2 cup vegetable oil</li>
+                        <li class="ingredient-item">1 teaspoon vanilla extract</li>
+                        <li class="ingredient-item">1 cup chocolate chips (optional)</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Instructions Section -->
+            <section class="instructions-section">
+                <div class="section-header" id="instructionsHeader">
+                    <h2 class="section-title">Instructions</h2>
+                    <button class="toggle-btn" id="instructionsToggle">
+                        <span class="toggle-icon">▼</span>
+                    </button>
+                </div>
+                <div class="section-content" id="instructionsContent">
+                    <ol class="instructions-list">
+                        <li class="instruction-step" data-time="5">Preheat your oven to 350°F (175°C). Grease two 9-inch round cake pans and dust with cocoa powder.</li>
+                        <li class="instruction-step" data-time="10">In a large bowl, whisk together flour, sugar, cocoa powder, baking soda, baking powder, and salt until well combined.</li>
+                        <li class="instruction-step" data-time="5">In another bowl, beat eggs, then whisk in buttermilk, coffee, oil, and vanilla extract.</li>
+                        <li class="instruction-step" data-time="3">Pour the wet ingredients into the dry ingredients and mix until just combined. Don't overmix.</li>
+                        <li class="instruction-step" data-time="2">Fold in chocolate chips if using. Divide batter evenly between prepared pans.</li>
+                        <li class="instruction-step" data-time="45">Bake for 30-35 minutes, or until a toothpick inserted in center comes out clean.</li>
+                        <li class="instruction-step" data-time="5">Cool in pans for 10 minutes, then turn out onto wire racks to cool completely before frosting.</li>
+                    </ol>
+                </div>
+            </section>
+
+            <!-- Cooking Controls -->
+            <div class="cooking-controls" id="cookingControls">
+                <button class="control-btn" id="prevBtn" disabled>Previous</button>
+                <button class="control-btn primary" id="nextBtn">Next Step</button>
+                <button class="control-btn" id="resetBtn">Reset</button>
+            </div>
+
+            <!-- Print Button -->
+            <div class="print-section">
+                <button class="print-btn" onclick="window.print()">
+                    <span class="btn-icon">🖨️</span>
+                    Print Recipe
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
